@@ -13,7 +13,7 @@ import lustre/internals/constants
 /// 
 /// Common attributes include: [`lang`](../attributes.html#lang).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/html
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/html>
 /// 
 pub fn html(
   attrs: List(Attribute(message)),
@@ -50,7 +50,7 @@ pub fn text(content: String) -> Element(message) {
 /// Common attributes include: [`href`](../attributes.html#href) and
 /// [`target`](../attributes.html#target).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base>
 /// 
 pub fn base(attrs: List(Attribute(message))) -> Element(message) {
   element("base", attrs, constants.empty_list)
@@ -64,7 +64,7 @@ pub fn base(attrs: List(Attribute(message))) -> Element(message) {
 /// the [`<html>`](#html) element and its two child elements: `<head>`] and
 /// [`<body>`](#body).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/head
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/head>
 /// 
 pub fn head(
   attrs: List(Attribute(message)),
@@ -93,7 +93,7 @@ pub fn head(
 /// [`title`](../attributes.html#title),
 /// [`type_`](../attributes.html#type_).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/link
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/link>
 /// 
 pub fn link(attrs: List(Attribute(message))) -> Element(message) {
   element("link", attrs, constants.empty_list)
@@ -123,7 +123,7 @@ pub fn link(attrs: List(Attribute(message))) -> Element(message) {
 /// [`name`](../attributes.html#name),
 /// [`itemprop`](../attributes.html#itemprop).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta>
 /// 
 pub fn meta(attrs: List(Attribute(message))) -> Element(message) {
   element("meta", attrs, constants.empty_list)
@@ -140,7 +140,7 @@ pub fn meta(attrs: List(Attribute(message))) -> Element(message) {
 /// [`nonce`](../attributes.html#nonce),
 /// [`title`](../attributes.html#title).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/style
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/style>
 /// 
 pub fn style(attrs: List(Attribute(message)), css: String) -> Element(message) {
   element.unsafe_raw_html("", "style", attrs, css)
@@ -153,7 +153,7 @@ pub fn style(attrs: List(Attribute(message)), css: String) -> Element(message) {
 /// The content of the `<title>` element should be plain text and any HTML tags
 /// will be ignored.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/title
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/title>
 /// 
 pub fn title(
   attrs: List(Attribute(message)),
@@ -168,7 +168,7 @@ pub fn title(
 /// It is always a direct child of the [`<html>`](#html) element and should be
 /// accompanied by a single [`<head>`](#head) element.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/body
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/body>
 /// 
 pub fn body(
   attrs: List(Attribute(message)),
@@ -190,7 +190,7 @@ pub fn body(
 /// _furthest_ [`<article>`](#article) or [`<body>`](#body) ancestor, and should
 /// not be used to provide general contact information unrelated to those elements.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/address
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/address>
 /// 
 pub fn address(
   attrs: List(Attribute(message)),
@@ -208,7 +208,7 @@ pub fn address(
 /// Articles may be nested. For example a weather card could be an `<article>`
 /// containing multiple nested `<article>` elements for each daily forecast.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article>
 /// 
 pub fn article(
   attrs: List(Attribute(message)),
@@ -220,7 +220,7 @@ pub fn article(
 /// The `<aside>` element represents content that is tangentially related to the
 /// main content of the document, such as sidebars, pull quotes, or ads.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/aside
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/aside>
 /// 
 pub fn aside(
   attrs: List(Attribute(message)),
@@ -234,7 +234,7 @@ pub fn aside(
 /// document or sectioning element (such as an [`<article>`](#article) or
 /// [`<section>`](#section)).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer>
 /// 
 pub fn footer(
   attrs: List(Attribute(message)),
@@ -251,7 +251,7 @@ pub fn footer(
 /// container for introductory content or navigational aids related specifically
 /// to that section.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/header
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/header>
 /// 
 pub fn header(
   attrs: List(Attribute(message)),
@@ -265,7 +265,7 @@ pub fn header(
 /// for screen readers and as such it is important that headings correctly form
 /// a hierarchical structure without skipping levels.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements>
 /// 
 pub fn h1(
   attrs: List(Attribute(message)),
@@ -279,7 +279,7 @@ pub fn h1(
 /// for screen readers and as such it is important that headings correctly form
 /// a hierarchical structure without skipping levels.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements>
 /// 
 pub fn h2(
   attrs: List(Attribute(message)),
@@ -293,7 +293,7 @@ pub fn h2(
 /// for screen readers and as such it is important that headings correctly form
 /// a hierarchical structure without skipping levels.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements>
 /// 
 pub fn h3(
   attrs: List(Attribute(message)),
@@ -307,7 +307,7 @@ pub fn h3(
 /// for screen readers and as such it is important that headings correctly form
 /// a hierarchical structure without skipping levels.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements>
 /// 
 pub fn h4(
   attrs: List(Attribute(message)),
@@ -321,7 +321,7 @@ pub fn h4(
 /// for screen readers and as such it is important that headings correctly form
 /// a hierarchical structure without skipping levels.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements>
 /// 
 pub fn h5(
   attrs: List(Attribute(message)),
@@ -335,7 +335,7 @@ pub fn h5(
 /// for screen readers and as such it is important that headings correctly form
 /// a hierarchical structure without skipping levels.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/heading_elements>
 /// 
 pub fn h6(
   attrs: List(Attribute(message)),
@@ -348,7 +348,7 @@ pub fn h6(
 /// one or more [paragraphs](#p) acting as subheadings, alternative titles, or
 /// taglines.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/hgroup
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/hgroup>
 /// 
 pub fn hgroup(
   attrs: List(Attribute(message)),
@@ -363,7 +363,7 @@ pub fn hgroup(
 /// 
 /// There should only be one visible `<main>` element on the page.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main>
 /// 
 pub fn main(
   attrs: List(Attribute(message)),
@@ -378,7 +378,7 @@ pub fn main(
 /// the page by, for example, omitting navigational content from the main reading
 /// flow.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav>
 /// 
 pub fn nav(
   attrs: List(Attribute(message)),
@@ -395,7 +395,7 @@ pub fn nav(
 /// used such as [`<article>`](#article), [`<aside>`](#aside), [`<main>`](#main),
 /// or [`<nav>`](#nav).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section>
 /// 
 pub fn section(
   attrs: List(Attribute(message)),
@@ -408,7 +408,7 @@ pub fn section(
 /// controls or other content specifically related to search or filtering
 /// functionality.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/search
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/search>
 /// 
 pub fn search(
   attrs: List(Attribute(message)),
@@ -424,7 +424,7 @@ pub fn search(
 /// 
 /// Common attributes include: [`cite`](../attribute.html#cite)
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote>
 /// 
 pub fn blockquote(
   attrs: List(Attribute(message)),
@@ -436,7 +436,7 @@ pub fn blockquote(
 /// The `<dd>` element provides a description or definition for a preceding
 /// [term](#dt) in a [description list](#dl).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dd
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dd>
 /// 
 pub fn dd(
   attrs: List(Attribute(message)),
@@ -448,7 +448,7 @@ pub fn dd(
 /// A `<div>` is a generic container with no special meaning or semantics. These
 /// elements are primarily used for grouping and styling content with CSS.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div>
 /// 
 pub fn div(
   attrs: List(Attribute(message)),
@@ -468,7 +468,7 @@ pub fn dl(
 /// The `<dt>` element represents a term in a [description list](#dl) that will
 /// be defined by a subsequent [`<dd>`](#dd) element.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dt
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dt>
 /// 
 pub fn dt(
   attrs: List(Attribute(message)),
@@ -482,7 +482,7 @@ pub fn dt(
 /// to provide a description of the figure and is therefore important to include
 /// when content such as a chart would otherwise lack a textual description.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figcaption
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figcaption>
 /// 
 pub fn figcaption(
   attrs: List(Attribute(message)),
@@ -500,7 +500,7 @@ pub fn figcaption(
 /// [`<figcaption>`](#figcaption) element to provide a description for assistive
 /// technologies.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figure
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figure>
 /// 
 pub fn figure(
   attrs: List(Attribute(message)),
@@ -515,7 +515,7 @@ pub fn figure(
 /// Additionally, the `<hr>` element may be used inside a [`<select>`](#select)
 /// to separate groups of options within the dropdown menu.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/hr
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/hr>
 /// 
 pub fn hr(attrs: List(Attribute(message))) -> Element(message) {
   element("hr", attrs, constants.empty_list)
@@ -525,7 +525,7 @@ pub fn hr(attrs: List(Attribute(message))) -> Element(message) {
 /// list, or a [`<menu>`](#menu). The `<li>` element must be a _direct_ child of
 /// one of these elements in order to be valid HTML.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li>
 /// 
 pub fn li(
   attrs: List(Attribute(message)),
@@ -539,7 +539,7 @@ pub fn li(
 /// contain a list of commands or controls rather than a bulleted list used in
 /// prose.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/menu
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/menu>
 /// 
 pub fn menu(
   attrs: List(Attribute(message)),
@@ -554,7 +554,7 @@ pub fn menu(
 /// Common attributes include: [`reversed`](../attribute.html#reversed),
 /// [`start`](../attribute.html#start), and [`type`](../attribute.html#type).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol>
 /// 
 pub fn ol(
   attrs: List(Attribute(message)),
@@ -568,7 +568,7 @@ pub fn ol(
 /// improves the experience for users of assistive technologies too as it makes
 /// it possible to quickly skim through the content.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p>
 /// 
 pub fn p(
   attrs: List(Attribute(message)),
@@ -589,7 +589,7 @@ pub fn p(
 /// descriptive [`<figcaption>`](#figcaption) that can be read by assistive
 /// technologies.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/pre
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/pre>
 /// 
 pub fn pre(
   attrs: List(Attribute(message)),
@@ -603,7 +603,7 @@ pub fn pre(
 /// the [`<menu>`](#menu) element but may be preferable in prose and other content
 /// where a bulleted list makes more sense than a menu of options.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul>
 /// 
 pub fn ul(
   attrs: List(Attribute(message)),
@@ -629,7 +629,7 @@ pub fn ul(
 /// [`rel`](../attribute.html#rel), [`target`](../attribute.html#target), and 
 /// [`type`](../attribute.html#type).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a>
 /// 
 pub fn a(
   attrs: List(Attribute(message)),
@@ -645,7 +645,7 @@ pub fn a(
 /// 
 /// Common attributes include: [`title`](../attribute.html#title).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/abbr
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/abbr>
 /// 
 pub fn abbr(
   attrs: List(Attribute(message)),
@@ -668,7 +668,7 @@ pub fn abbr(
 /// - `<strong>` to indicate greater importance.
 /// - `<u>` for non-textual annotations.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/b
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/b>
 /// 
 pub fn b(
   attrs: List(Attribute(message)),
@@ -683,7 +683,7 @@ pub fn b(
 /// 
 /// Common attributes include: [`dir`](../attribute.html#dir).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/bdi
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/bdi>
 /// 
 pub fn bdi(
   attrs: List(Attribute(message)),
@@ -697,7 +697,7 @@ pub fn bdi(
 /// 
 /// Common attributes include: [`dir`](../attribute.html#dir).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/bdo
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/bdo>
 /// 
 pub fn bdo(
   attrs: List(Attribute(message)),
@@ -714,7 +714,7 @@ pub fn bdo(
 /// the `<br>` element where it is stylistically appropriate, such as in a poem
 /// or when writing out an address.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/br
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/br>
 /// 
 pub fn br(attrs: List(Attribute(message))) -> Element(message) {
   element("br", attrs, constants.empty_list)
@@ -734,7 +734,7 @@ pub fn br(attrs: List(Attribute(message))) -> Element(message) {
 /// - `<strong>` to indicate greater importance.
 /// - `<u>` for non-textual annotations.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/cite
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/cite>
 /// 
 pub fn cite(
   attrs: List(Attribute(message)),
@@ -749,7 +749,7 @@ pub fn cite(
 /// To include larger snippets of code or entire files, you can wrap a `<code>`
 /// element inside a [`<pre>`](#pre) element.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/code
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/code>
 /// 
 pub fn code(
   attrs: List(Attribute(message)),
@@ -766,7 +766,7 @@ pub fn code(
 /// 
 /// Common attributes include: [`value`](../attribute.html#value).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/data
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/data>
 /// 
 pub fn data(
   attrs: List(Attribute(message)),
@@ -781,7 +781,7 @@ pub fn data(
 /// 
 /// Common attributes include: [`title`](../attribute.html#title).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dfn
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dfn>
 /// 
 pub fn dfn(
   attrs: List(Attribute(message)),
@@ -808,7 +808,7 @@ pub fn dfn(
 /// `<em>` elements can be nested inside one another, communicating greater levels
 /// of emphasis.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/em
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/em>
 /// 
 pub fn em(
   attrs: List(Attribute(message)),
@@ -837,7 +837,7 @@ pub fn em(
 /// In modern HTML, however, it's important to use this element when its _semantics_
 /// are appropriate.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/i
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/i>
 /// 
 pub fn i(
   attrs: List(Attribute(message)),
@@ -852,7 +852,7 @@ pub fn i(
 /// `<kbd>` elements can be nested inside one another to indicate individual key
 /// presses or units of input.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/kbd
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/kbd>
 /// 
 pub fn kbd(
   attrs: List(Attribute(message)),
@@ -874,7 +874,7 @@ pub fn kbd(
 /// - `<strong>` to indicate greater importance.
 /// - `<u>` for non-textual annotations.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/mark
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/mark>
 /// 
 pub fn mark(
   attrs: List(Attribute(message)),
@@ -888,7 +888,7 @@ pub fn mark(
 /// 
 /// Common attributes include: [`cite`](../attribute.html#cite).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/q
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/q>
 /// 
 pub fn q(
   attrs: List(Attribute(message)),
@@ -904,7 +904,7 @@ pub fn q(
 /// The browser will correctly omit these parenthesis if it supports ruby annotations,
 /// while providing a fallback for browsers that do not.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/rp
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/rp>
 /// 
 pub fn rp(
   attrs: List(Attribute(message)),
@@ -917,7 +917,7 @@ pub fn rp(
 /// at [`<rp>`](#rp) elements to provide ruby annotations for East Asian typography,
 /// for example by providing Japanese furigana or Chinese pinyin.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/rt
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/rt>
 /// 
 pub fn rt(
   attrs: List(Attribute(message)),
@@ -930,7 +930,7 @@ pub fn rt(
 /// elements to wrap East Asian typography with annotations such as Japanese
 /// furigana or Chinese pinyin.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/ruby
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/ruby>
 /// 
 pub fn ruby(
   attrs: List(Attribute(message)),
@@ -945,7 +945,7 @@ pub fn ruby(
 /// To represent document edits you should use the [`<del>`](#del) and [`<ins>`](#ins)
 /// elements instead.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/s
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/s>
 /// 
 pub fn s(
   attrs: List(Attribute(message)),
@@ -958,7 +958,7 @@ pub fn s(
 /// computer program, such as the output of a command-line tool or a code
 /// snippet.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/samp
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/samp>
 /// 
 pub fn samp(
   attrs: List(Attribute(message)),
@@ -970,7 +970,7 @@ pub fn samp(
 /// You can use the `<small>` element to represent small print like copyright
 /// or legal notices.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/small
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/small>
 /// 
 pub fn small(
   attrs: List(Attribute(message)),
@@ -984,7 +984,7 @@ pub fn small(
 /// some inline text and no semantic HTML element is appropriate, you can use a
 /// `<span>` to wrap the content and apply CSS styles as appropriate.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/span
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/span>
 /// 
 pub fn span(
   attrs: List(Attribute(message)),
@@ -1004,7 +1004,7 @@ pub fn span(
 /// - `<mark>` for highlighting text.
 /// - `<u>` for non-textual annotations.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/strong
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/strong>
 /// 
 pub fn strong(
   attrs: List(Attribute(message)),
@@ -1020,7 +1020,7 @@ pub fn strong(
 /// subscript text is desired for purely presentation purposes, CSS should be used
 /// instead.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/sub
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/sub>
 /// 
 pub fn sub(
   attrs: List(Attribute(message)),
@@ -1036,7 +1036,7 @@ pub fn sub(
 /// superscript text is desired for purely presentation purposes, CSS should be used
 /// instead.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/sup
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/sup>
 /// 
 pub fn sup(
   attrs: List(Attribute(message)),
@@ -1050,7 +1050,7 @@ pub fn sup(
 /// 
 /// Common attributes include: [`datetime`](../attribute.html#datetime).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/time
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/time>
 /// 
 pub fn time(
   attrs: List(Attribute(message)),
@@ -1074,7 +1074,7 @@ pub fn time(
 /// While browsers typically render `<u>` elements with an underline, it is important
 /// _not_ to use this element for presentation purposes. 
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/u
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/u>
 /// 
 pub fn u(
   attrs: List(Attribute(message)),
@@ -1086,7 +1086,7 @@ pub fn u(
 /// You can use the `<var>` element to indicate the name of a variable when
 /// referencing computer code or writing a mathematical expression.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/var
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/var>
 /// 
 pub fn var(
   attrs: List(Attribute(message)),
@@ -1099,7 +1099,7 @@ pub fn var(
 /// word to improve line breaking. This is useful in cases where the line breaking
 /// rules would otherwise prevent a line break at a desirable location.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/wbr
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/wbr>
 /// 
 pub fn wbr(attrs: List(Attribute(message))) -> Element(message) {
   element("wbr", attrs, constants.empty_list)
@@ -1115,7 +1115,7 @@ pub fn wbr(attrs: List(Attribute(message))) -> Element(message) {
 /// [`referrerpolicy`](../attribute.html#referrerpolicy), [`rel`](../attribute.html#rel),
 /// [`shape`](../attribute.html#shape), and [`target`](../attribute.html#target).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/area
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/area>
 /// 
 pub fn area(attrs: List(Attribute(message))) -> Element(message) {
   element("area", attrs, constants.empty_list)
@@ -1131,7 +1131,7 @@ pub fn area(attrs: List(Attribute(message))) -> Element(message) {
 /// [`loop`](../attribute.html#loop), [`preload`](../attribute.html#preload),
 /// and [`src`](../attribute.html#src).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio>
 /// 
 pub fn audio(
   attrs: List(Attribute(message)),
@@ -1154,7 +1154,7 @@ pub fn audio(
 /// [`src`](../attribute.html#src), [`srcset`](../attribute.html#srcset), and
 /// [`width`](../attribute.html#width).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img>
 /// 
 pub fn img(attrs: List(Attribute(message))) -> Element(message) {
   element("img", attrs, constants.empty_list)
@@ -1165,7 +1165,7 @@ pub fn img(attrs: List(Attribute(message))) -> Element(message) {
 /// 
 /// Common attributes include: [`name`](../attribute.html#name).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/map
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/map>
 /// 
 pub fn map(
   attrs: List(Attribute(message)),
@@ -1183,7 +1183,7 @@ pub fn map(
 /// [`label`](../attribute.html#label), [`src`](../attribute.html#src), and
 /// [`srclang`](../attribute.html#srclang).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/track
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/track>
 /// 
 pub fn track(attrs: List(Attribute(message))) -> Element(message) {
   element("track", attrs, constants.empty_list)
@@ -1202,7 +1202,7 @@ pub fn track(attrs: List(Attribute(message))) -> Element(message) {
 /// [`preload`](../attributes.html#preload), [`src`](../attributes.html#src), and
 /// [`width`](../attributes.html#width).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video>
 /// 
 pub fn video(
   attrs: List(Attribute(message)),
@@ -1221,7 +1221,7 @@ pub fn video(
 /// [`src`](../attributes.html#src), [`type_`](../attributes.html#type_), and
 /// [`width`](../attributes.html#width).
 ///
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/embed
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/embed>
 ///
 pub fn embed(attrs: List(Attribute(message))) -> Element(message) {
   element("embed", attrs, constants.empty_list)
@@ -1238,7 +1238,7 @@ pub fn embed(attrs: List(Attribute(message))) -> Element(message) {
 /// [`sandbox`](../attribute.html#sandbox), [`src`](../attribute.html#src),
 /// [`srcdoc`](../attribute.html#srcdoc), and [`width`](../attribute.html#width).
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe>
 ///
 pub fn iframe(attrs: List(Attribute(message))) -> Element(message) {
   element("iframe", attrs, constants.empty_list)
@@ -1254,7 +1254,7 @@ pub fn iframe(attrs: List(Attribute(message))) -> Element(message) {
 /// [`name`](../attributes.html#name), [`type_`](../attributes.html#type_), and
 /// [`width`](../attributes.html#width).
 ///
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/object
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/object>
 ///
 pub fn object(attrs: List(Attribute(message))) -> Element(message) {
   element("object", attrs, constants.empty_list)
@@ -1265,7 +1265,7 @@ pub fn object(attrs: List(Attribute(message))) -> Element(message) {
 /// device screen sizes, or provide the same image in multiple formats for wider
 /// browser support.
 /// 
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture>
 ///
 pub fn picture(
   attrs: List(Attribute(message)),
@@ -1290,7 +1290,7 @@ pub fn portal(attrs: List(Attribute(message))) -> Element(message) {
 /// [`src`](../attributes.html#src), [`srcset`](../attributes.html#srcset),
 /// [`type_`](../attributes.html#type_), and [`width`](../attributes.html#width).
 ///
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/source
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/source>
 ///
 pub fn source(attrs: List(Attribute(message))) -> Element(message) {
   element("source", attrs, constants.empty_list)
@@ -1555,7 +1555,7 @@ pub fn textarea(
 ///
 /// Common attributes include: [`open`](../attributes.html#open).
 ///
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details>
 ///
 pub fn details(
   attrs: List(Attribute(message)),
@@ -1572,7 +1572,7 @@ pub fn details(
 /// Common attributes include: [`closedby`](../attributes.html#closedby) and
 /// [`open`](../attributes.html#open).
 ///
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog>
 ///
 pub fn dialog(
   attrs: List(Attribute(message)),
@@ -1586,7 +1586,7 @@ pub fn dialog(
 /// element so it's important that its content describes or summarises whatever 
 /// the `<details>` element contains.
 ///
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/summary
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/summary>
 ///
 pub fn summary(
   attrs: List(Attribute(message)),
@@ -1607,7 +1607,7 @@ pub fn summary(
 /// 
 /// Common attributes include: [`name`](../attributes.html#name).
 ///
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/slot
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/slot>
 ///
 pub fn slot(
   attrs: List(Attribute(message)),
@@ -1625,7 +1625,7 @@ pub fn slot(
 /// [`shadowrootdelegatesfocus`](../attributes.html#shadowrootdelegatesfocus), and
 /// [`shadowrootserializable`](../attributes.html#shadowrootserializable).
 ///
-/// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/template
+/// See also: <https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/template>
 ///
 pub fn template(
   attrs: List(Attribute(message)),

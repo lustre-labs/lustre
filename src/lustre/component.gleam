@@ -6,11 +6,11 @@
 //// you get the most out of Lustre's component system. The following resources
 //// are a great place to start:
 ////
-////   - https://developer.mozilla.org/en-US/docs/Web/Web_Components
+////   - <https://developer.mozilla.org/en-US/docs/Web/Web_Components>
 ////
-////   - https://css-tricks.com/web-components-demystified/
+////   - <https://css-tricks.com/web-components-demystified/>
 ////
-////   - https://github.com/web-padawan/awesome-web-components
+////   - <https://github.com/web-padawan/awesome-web-components>
 ////
 //// ## Examples
 ////
@@ -359,7 +359,7 @@ pub fn on_disconnect(message: message) -> Option(message) {
 ///
 /// To learn more about Shadow DOM and slots, see this excellent guide:
 ///
-///   - https://javascript.info/slots-composition
+///   - <https://javascript.info/slots-composition>
 ///
 pub fn default_slot(
   attributes: List(Attribute(message)),
@@ -377,7 +377,7 @@ pub fn default_slot(
 ///
 /// To learn more about Shadow DOM and slots, see this excellent guide:
 ///
-///   - https://javascript.info/slots-composition
+///   - <https://javascript.info/slots-composition>
 ///
 pub fn named_slot(
   name: String,
@@ -426,9 +426,9 @@ pub fn named_slot(
 ///
 /// To learn more about the CSS Shadow Parts specification, see:
 ///
-///   - https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/part
+///   - <https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/part>
 ///
-///   - https://developer.mozilla.org/en-US/docs/Web/CSS/::part
+///   - <https://developer.mozilla.org/en-US/docs/Web/CSS/::part>
 ///
 pub fn part(name: String) -> Attribute(message) {
   attribute("part", name)
@@ -520,9 +520,9 @@ fn do_parts(names: List(#(String, Bool)), part: String) -> String {
 ///
 /// To learn more about the CSS Shadow Parts specification, see:
 ///
-///   - https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/exportparts
+///   - <https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/exportparts>
 ///
-///   - https://developer.mozilla.org/en-US/docs/Web/CSS/::part
+///   - <https://developer.mozilla.org/en-US/docs/Web/CSS/::part>
 ///
 pub fn exportparts(names: List(String)) -> Attribute(message) {
   attribute("exportparts", string.join(names, ", "))
@@ -533,9 +533,9 @@ pub fn exportparts(names: List(String)) -> Attribute(message) {
 ///
 /// To learn more about Shadow DOM and slots, see:
 ///
-///   - https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/slot
+///   - <https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/slot>
 ///
-///   - https://javascript.info/slots-composition
+///   - <https://javascript.info/slots-composition>
 ///
 pub fn slot(name: String) -> Attribute(message) {
   attribute("slot", name)
