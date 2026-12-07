@@ -750,6 +750,7 @@ var LustreEvent = class extends CustomEvent {
 };
 
 // build/dev/javascript/lustre/lustre/runtime/transport.mjs
+var version = "5.8.0";
 var mount_kind = 0;
 var reconcile_kind = 1;
 var emit_kind = 2;
@@ -777,6 +778,7 @@ var ServerComponent = class extends HTMLElement {
   #remoteObservedAttributes = /* @__PURE__ */ new Set();
   #remoteObservedProperties = /* @__PURE__ */ new Set();
   #connected = false;
+  #reportedVersionMismatch = false;
   #contexts = /* @__PURE__ */ new Map();
   #provided = /* @__PURE__ */ new Set();
   #contextSubscriptions = /* @__PURE__ */ new Map();
@@ -885,6 +887,7 @@ var ServerComponent = class extends HTMLElement {
   async messageReceivedCallback(data) {
     switch (data.kind) {
       case mount_kind: {
+        this.#checkVersion(data.version);
         this.#shadowRoot ??= this.attachShadow({
           mode: data.open_shadow_root ? "open" : "closed"
         });
@@ -1084,6 +1087,22 @@ var ServerComponent = class extends HTMLElement {
     }
   }
   //
+  /** The messages a server component and this runtime send each other are an
+   *  implementation detail of Lustre, and their format can change in any release.
+   *  If the server is running a different version of Lustre to the one this
+   *  runtime was built from then there's no telling what might break, so we make
+   *  sure the developer knows about it.
+   *
+   */
+  #checkVersion(serverVersion) {
+    if (serverVersion === version || this.#reportedVersionMismatch) return;
+    this.#reportedVersionMismatch = true;
+    const route = this.getAttribute("route");
+    const server = serverVersion ? `Lustre v${serverVersion}` : "an older version of Lustre";
+    console.error(
+      `[lustre] The server component at "${route}" is running ${server} but this client runtime is from Lustre v${version}. They need to be the same version or the component may not work correctly.`
+    );
+  }
   async #adoptStyleSheets() {
     this.shadowRoot.adoptedStyleSheets = [];
     while (this.#adoptedStyleNodes.length) {

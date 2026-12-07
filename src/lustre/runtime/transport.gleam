@@ -8,11 +8,24 @@ import gleam/json.{type Json}
 import lustre/vdom/patch.{type Patch}
 import lustre/vdom/vnode.{type Element, type Memos}
 
+// CONSTANTS -------------------------------------------------------------------
+
+/// The version of Lustre this code is a part of. The format of the messages in
+/// this module is an implementation detail that can change in any release, so a
+/// server component includes its version when it mounts and the client runtime
+/// checks that against the version it was built from.
+///
+/// This has to be kept in step with the version in `gleam.toml`. There is a test
+/// that fails if the two ever differ.
+///
+pub const version: String = "5.8.0"
+
 // TYPES -----------------------------------------------------------------------
 
 pub type ClientMessage(message) {
   Mount(
     kind: Int,
+    version: String,
     open_shadow_root: Bool,
     will_adopt_styles: Bool,
     observed_attributes: List(String),
@@ -53,6 +66,7 @@ pub fn mount(
 ) -> ClientMessage(message) {
   Mount(
     kind: mount_kind,
+    version:,
     open_shadow_root:,
     will_adopt_styles:,
     observed_attributes:,
@@ -143,6 +157,7 @@ pub fn client_message_to_json(message: ClientMessage(message)) -> Json {
   case message {
     Mount(
       kind:,
+      version:,
       open_shadow_root:,
       will_adopt_styles:,
       observed_attributes:,
@@ -154,6 +169,7 @@ pub fn client_message_to_json(message: ClientMessage(message)) -> Json {
     ) ->
       mount_to_json(
         kind,
+        version,
         open_shadow_root,
         will_adopt_styles,
         observed_attributes,
@@ -173,6 +189,7 @@ pub fn client_message_to_json(message: ClientMessage(message)) -> Json {
 
 fn mount_to_json(
   kind: Int,
+  version: String,
   open_shadow_root: Bool,
   will_adopt_styles: Bool,
   observed_attributes: List(String),
@@ -184,6 +201,7 @@ fn mount_to_json(
 ) -> Json {
   json.object([
     #("kind", json.int(kind)),
+    #("version", json.string(version)),
     #("open_shadow_root", json.bool(open_shadow_root)),
     #("will_adopt_styles", json.bool(will_adopt_styles)),
     #("observed_attributes", json.array(observed_attributes, json.string)),
