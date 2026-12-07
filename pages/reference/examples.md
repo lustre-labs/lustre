@@ -104,8 +104,11 @@ Lustre components can also be run in real-time on the server, allowing you to
 take a part of your application and move it closer to the data source. These
 examples demonstrate Lustre's _server components_.
 
-- [`01-basic-setup`](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/01-basic-setup)
+- [`01-basic-setup-erlang`](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/01-basic-setup-erlang)
   introduces server components in Lustre.
+
+- [`01-basic-setup-javascript`](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/01-basic-setup-javascript)
+  is the same introduction for the JavaScript target.
 
 - [`02-attributes-and-events`](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/02-attributes-and-events)
   shows working with attributes and events in server components.
@@ -116,8 +119,12 @@ examples demonstrate Lustre's _server components_.
 - [`04-multiple-clients`](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/04-multiple-clients)
   shows how to handle multiple clients connected to the same server component runtime.
 
-- [`5-publish-subscribe`](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/05-publish-subscribe)
+- [`05-publish-subscribe`](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/05-publish-subscribe)
   shows how to handle multiple server components using publish-subscribe to communicate.
+
+- [`06-csrf-protection`](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/06-csrf-protection)
+  demonstrates embedding a csrf-token meta tag in the page and validating it during
+  the initial WebSocket connection.
 
 ## Getting help
 

@@ -58,7 +58,9 @@
 //// best ways to use them and show them off. Here are a few examples we've
 //// developed so far:
 ////
-//// - [Basic setup](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/01-basic-setup)
+//// - [Basic setup on Erlang](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/01-basic-setup-erlang)
+////
+//// - [Basic setup on JavaScript](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/01-basic-setup-javascript)
 ////
 //// - [Custom attributes and events](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/02-attributes-and-events)
 ////

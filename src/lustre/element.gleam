@@ -307,7 +307,7 @@ pub fn to_string_tree(element: Element(message)) -> StringTree {
   vnode.to_string_tree(element, "")
 }
 
-/// Converts an element to a `StringTree` like [`to_string_builder`](#to_string_builder),
+/// Converts an element to a `StringTree` like [`to_string_tree`](#to_string_tree),
 /// but prepends a `<!doctype html>` declaration. This is useful for rendering
 /// complete HTML documents.
 ///
