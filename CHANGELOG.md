@@ -9,6 +9,12 @@ Changelogs can change! If you spot something is wrong or missing, please conside
 [opening an issue](https://github.com/lustre-labs/lustre/issues/new) or a pull
 request to fix it.
 
+## Unreleased
+
+### Added
+
+- [lustre/server_component] The client runtime now logs an error when it comes from a different version of Lustre than the server component it connects to.
+
 ## [v5.8.0] - 2026-11-25
 
 ## Added
