@@ -467,7 +467,7 @@ pub fn factory(
 /// > **Note**: This function is only meaningful when running in the browser and will
 /// > produce a `NotABrowser` error if called anywhere else. For server contexts,
 /// > you can render a Lustre server component using [`start_server_component`](#start_server_component)
-/// > instead.
+/// > or [`supervised`](#supervised) instead.
 ///
 @external(javascript, "./lustre/runtime/client/component.ffi.mjs", "make_component")
 pub fn register(
