@@ -37,7 +37,27 @@ pub fn attribute(name: String, value: String) -> Attribute(message) {
   vattr.attribute(name, value)
 }
 
-fn boolean_attribute(name: String, value: Bool) -> Attribute(message) {
+/// Create a boolean HTML attribute. A boolean attribute is "on" whenever it is
+/// present on an element, no matter what its value is, and "off" only when it is
+/// missing entirely. That means `disabled="false"` still disables an element!
+///
+/// When `True` this is the same as `attribute(name, "")`. When `False` the
+/// attribute is left off the element: it is removed if it was set before, and it
+/// is not rendered when calling [`element.to_string`](./element.html#to_string).
+///
+/// Lustre already has functions for the boolean attributes in the HTML spec such
+/// as [`disabled`](#disabled) and [`required`](#required). This function is for
+/// the ones it doesn't know about, like attributes on custom elements or ones
+/// that are too new to have a function of their own yet:
+///
+/// ```gleam
+/// html.input([
+///   attribute.type_("checkbox"),
+///   attribute.boolean_attribute("switch", True),
+/// ])
+/// ```
+///
+pub fn boolean_attribute(name: String, value: Bool) -> Attribute(message) {
   case value {
     True -> attribute(name, "")
     False -> property(name, json.bool(False))

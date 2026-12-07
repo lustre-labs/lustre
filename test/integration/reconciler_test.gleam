@@ -164,6 +164,27 @@ pub fn reconciler_push_node_attribute_removed_test() {
 }
 
 @target(javascript)
+pub fn reconciler_push_boolean_attribute_toggled_test() {
+  use <- lustre_test.test_filter(
+    "reconciler_push_boolean_attribute_toggled_test",
+  )
+
+  let off = html.div([attribute.boolean_attribute("wibble", False)], [])
+  let on = html.div([attribute.boolean_attribute("wibble", True)], [])
+
+  use reconciler <- with_reconciler(True)
+
+  mount(reconciler, off)
+  assert get_html() == "<div></div>"
+
+  push(reconciler, diff.diff(cache.new(), off, on).patch)
+  assert get_html() == "<div wibble=\"\"></div>"
+
+  push(reconciler, diff.diff(cache.new(), on, off).patch)
+  assert get_html() == "<div></div>"
+}
+
+@target(javascript)
 pub fn reconciler_push_node_many_attributes_changed_test() {
   use <- lustre_test.test_filter(
     "reconciler_push_node_many_attributes_changed_test",

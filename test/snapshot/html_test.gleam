@@ -413,6 +413,20 @@ pub fn default_selected_attribute_test() {
   )
 }
 
+pub fn boolean_attribute_test() {
+  use <- lustre_test.test_filter("boolean_attribute_test")
+
+  let input =
+    html.input([
+      attribute.type_("checkbox"),
+      attribute.boolean_attribute("switch", True),
+      attribute.boolean_attribute("inert", False),
+    ])
+
+  input
+  |> snapshot("Boolean attributes should only be rendered when true")
+}
+
 // NAMESPACE TESTS -------------------------------------------------------------
 
 pub fn namespaced_nesting_same_test() {
