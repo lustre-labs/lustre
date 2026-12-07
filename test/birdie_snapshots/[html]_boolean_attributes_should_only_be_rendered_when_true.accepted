@@ -1,0 +1,5 @@
+---
+version: 2.0.2
+title: [html] Boolean attributes should only be rendered when true
+---
+<input switch type="checkbox">
