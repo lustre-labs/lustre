@@ -11,7 +11,7 @@ import lustre/internals/constants
 /// a page with Lustre, it's important to always start with the `<html>` element
 /// and its two child elements: [`<head>`](#head) and [`<body>`](#body).
 /// 
-/// Common attributes include: [`lang`](../attributes.html#lang).
+/// Common attributes include: [`lang`](../attribute.html#lang).
 /// 
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/html
 /// 
@@ -47,8 +47,8 @@ pub fn text(content: String) -> Element(message) {
 /// The `<base>` element lets you change the base URL for all relative URLs in
 /// the document. 
 /// 
-/// Common attributes include: [`href`](../attributes.html#href) and
-/// [`target`](../attributes.html#target).
+/// Common attributes include: [`href`](../attribute.html#href) and
+/// [`target`](../attribute.html#target).
 /// 
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
 /// 
@@ -76,22 +76,22 @@ pub fn head(
 /// You can use the `<link>` element to include external resources like stylesheets,
 /// fonts, and icons for mobile devices.
 /// 
-/// Common attributes include: [`as_`](../attributes.html#as_),
-/// [`blocking`](../attributes.html#blocking),
-/// [`crossorigin`](../attributes.html#crossorigin),
-/// [`disabled`](../attributes.html#disabled),
-/// [`fetchpriority`](../attributes.html#fetchpriority),
-/// [`href`](../attributes.html#href),
-/// [`hreflang`](../attributes.html#hreflang),
-/// [`imagesizes`](../attributes.html#imagesizes),
-/// [`imagesrcset`](../attributes.html#imagesrcset),
-/// [`integrity`](../attributes.html#integrity),
-/// [`media`](../attributes.html#media),
-/// [`referrerpolicy`](../attributes.html#referrerpolicy),
-/// [`rel`](../attributes.html#rel),
-/// [`sizes`](../attributes.html#sizes),
-/// [`title`](../attributes.html#title),
-/// [`type_`](../attributes.html#type_).
+/// Common attributes include: [`as_`](../attribute.html#as_),
+/// [`blocking`](../attribute.html#blocking),
+/// [`crossorigin`](../attribute.html#crossorigin),
+/// [`disabled`](../attribute.html#disabled),
+/// [`fetchpriority`](../attribute.html#fetchpriority),
+/// [`href`](../attribute.html#href),
+/// [`hreflang`](../attribute.html#hreflang),
+/// [`imagesizes`](../attribute.html#imagesizes),
+/// [`imagesrcset`](../attribute.html#imagesrcset),
+/// [`integrity`](../attribute.html#integrity),
+/// [`media`](../attribute.html#media),
+/// [`referrerpolicy`](../attribute.html#referrerpolicy),
+/// [`rel`](../attribute.html#rel),
+/// [`sizes`](../attribute.html#sizes),
+/// [`title`](../attribute.html#title),
+/// [`type_`](../attribute.html#type_).
 /// 
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/link
 /// 
@@ -103,25 +103,25 @@ pub fn link(attrs: List(Attribute(message))) -> Element(message) {
 /// that cannot be represented by existing more-specific elements. The kind of
 /// metadata being provided depends on which one of the follow attributes is used:
 /// 
-/// - [`name`](../attributes.html#name) means the element is providing metadata
+/// - [`name`](../attribute.html#name) means the element is providing metadata
 ///   about the entire page, such as the author, its description, or some keywords.
 /// 
-/// - [`http_equiv`](../attributes.html#http_equiv) is used to simulate certain
+/// - [`http_equiv`](../attribute.html#http_equiv) is used to simulate certain
 ///   HTTP headers as if the response that returned the HTML document included them.
 /// 
-/// - The [`charset`](../attributes.html#charset) attribute specifies the character
+/// - The [`charset`](../attribute.html#charset) attribute specifies the character
 ///   encoding for the HTML document.
 /// 
-/// - [`itemprop`](../attributes.html#itemprop) is used to specify machine-readable
+/// - [`itemprop`](../attribute.html#itemprop) is used to specify machine-readable
 ///   microdata that may be used by search engines and crawlers to better-understand
 ///   the content.
 /// 
-/// Common attributes include: [`charset`](../attributes.html#charset),
-/// [`content`](../attributes.html#content),
-/// [`http_equiv`](../attributes.html#http_equiv),
-/// [`media`](../attributes.html#media),
-/// [`name`](../attributes.html#name),
-/// [`itemprop`](../attributes.html#itemprop).
+/// Common attributes include: [`charset`](../attribute.html#charset),
+/// [`content`](../attribute.html#content),
+/// [`http_equiv`](../attribute.html#http_equiv),
+/// [`media`](../attribute.html#media),
+/// [`name`](../attribute.html#name),
+/// [`itemprop`](../attribute.html#itemprop).
 /// 
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta
 /// 
@@ -135,10 +135,10 @@ pub fn meta(attrs: List(Attribute(message))) -> Element(message) {
 /// [`<body>`](#body) when making use of the [`@scope`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@scope)
 /// rule.
 /// 
-/// Common attributes include: [`blocking`](../attributes.html#blocking),
-/// [`media`](../attributes.html#media),
-/// [`nonce`](../attributes.html#nonce),
-/// [`title`](../attributes.html#title).
+/// Common attributes include: [`blocking`](../attribute.html#blocking),
+/// [`media`](../attribute.html#media),
+/// [`nonce`](../attribute.html#nonce),
+/// [`title`](../attribute.html#title).
 /// 
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/style
 /// 
@@ -552,7 +552,7 @@ pub fn menu(
 /// the items would change or destroy the meaning of the list.
 /// 
 /// Common attributes include: [`reversed`](../attribute.html#reversed),
-/// [`start`](../attribute.html#start), and [`type`](../attribute.html#type).
+/// [`start`](../attribute.html#start), and [`type`](../attribute.html#type_).
 /// 
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol
 /// 
@@ -627,7 +627,7 @@ pub fn ul(
 /// [`href`](../attribute.html#href), [`hreflang`](../attribute.html#hreflang),
 /// [`ping`](../attribute.html#ping), [`referrerpolicy`](../attribute.html#referrerpolicy),
 /// [`rel`](../attribute.html#rel), [`target`](../attribute.html#target), and 
-/// [`type`](../attribute.html#type).
+/// [`type`](../attribute.html#type_).
 /// 
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a
 /// 
@@ -1191,16 +1191,16 @@ pub fn track(attrs: List(Attribute(message))) -> Element(message) {
 
 /// You can use the `<video>` element to embed a video in a Web page.
 /// 
-/// Common attributes include: [`autoplay`](../attributes.html#autoplay), [`controls`](../attributes.html#controls),
-/// [`controlslist`](../attributes.html#controlslist), [`crossorigin`](../attributes.html#crossorigin),
-/// [`disablepictureinpicture`](../attributes.html#disablepictureinpicture),
-/// [`disableremoteplayback`](../attributes.html#disableremoteplayback),
-/// [`height`](../attributes.html#height), [`loading`](../attributes.html#loading),
-/// [`eager`](../attributes.html#eager), [`lazy`](../attributes.html#lazy),
-/// [`loop`](../attributes.html#loop), [`muted`](../attributes.html#muted),
-/// [`playsinline`](../attributes.html#playsinline), [`poster`](../attributes.html#poster),
-/// [`preload`](../attributes.html#preload), [`src`](../attributes.html#src), and
-/// [`width`](../attributes.html#width).
+/// Common attributes include: [`autoplay`](../attribute.html#autoplay), [`controls`](../attribute.html#controls),
+/// [`controlslist`](../attribute.html#controlslist), [`crossorigin`](../attribute.html#crossorigin),
+/// [`disablepictureinpicture`](../attribute.html#disablepictureinpicture),
+/// [`disableremoteplayback`](../attribute.html#disableremoteplayback),
+/// [`height`](../attribute.html#height), [`loading`](../attribute.html#loading),
+/// [`eager`](../attribute.html#eager), [`lazy`](../attribute.html#lazy),
+/// [`loop`](../attribute.html#loop), [`muted`](../attribute.html#muted),
+/// [`playsinline`](../attribute.html#playsinline), [`poster`](../attribute.html#poster),
+/// [`preload`](../attribute.html#preload), [`src`](../attribute.html#src), and
+/// [`width`](../attribute.html#width).
 /// 
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video
 /// 
@@ -1217,9 +1217,9 @@ pub fn video(
 /// content. In modern HTML, this element is typically superceded by more-specific
 /// elements such as [`<image>`](#img) or [`<video>`](#video).
 ///
-/// Common attributes include: [`height`](../attributes.html#height),
-/// [`src`](../attributes.html#src), [`type_`](../attributes.html#type_), and
-/// [`width`](../attributes.html#width).
+/// Common attributes include: [`height`](../attribute.html#height),
+/// [`src`](../attribute.html#src), [`type_`](../attribute.html#type_), and
+/// [`width`](../attribute.html#width).
 ///
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/embed
 ///
@@ -1249,10 +1249,10 @@ pub fn iframe(attrs: List(Attribute(message))) -> Element(message) {
 /// superceded by more-specific elements such as [`<image>`](#img) or [`<iframe>`](#iframe),
 /// but in some contexts it may be used to embed PDFs in browsers that support it.
 ///
-/// Common attributes include: [`data`](../attributes.html#data),
-/// [`form`](../attributes.html#form), [`height`](../attributes.html#height),
-/// [`name`](../attributes.html#name), [`type_`](../attributes.html#type_), and
-/// [`width`](../attributes.html#width).
+/// Common attributes include: [`data`](../attribute.html#data),
+/// [`form`](../attribute.html#form), [`height`](../attribute.html#height),
+/// [`name`](../attribute.html#name), [`type_`](../attribute.html#type_), and
+/// [`width`](../attribute.html#width).
 ///
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/object
 ///
@@ -1285,10 +1285,10 @@ pub fn portal(attrs: List(Attribute(message))) -> Element(message) {
 /// `<source>` elements can be used to link to more-modern file formats while
 /// providing graceful fallback options for older browsers.
 ///
-/// Common attributes include: [`height`](../attributes.html#height),
-/// [`media`](../attributes.html#media), [`sizes`](../attributes.html#sizes),
-/// [`src`](../attributes.html#src), [`srcset`](../attributes.html#srcset),
-/// [`type_`](../attributes.html#type_), and [`width`](../attributes.html#width).
+/// Common attributes include: [`height`](../attribute.html#height),
+/// [`media`](../attribute.html#media), [`sizes`](../attribute.html#sizes),
+/// [`src`](../attribute.html#src), [`srcset`](../attribute.html#srcset),
+/// [`type_`](../attribute.html#type_), and [`width`](../attribute.html#width).
 ///
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/source
 ///
@@ -1553,7 +1553,7 @@ pub fn textarea(
 /// element as its first child which is always visible and serves as the accessible
 /// description of the content that will be revealed.
 ///
-/// Common attributes include: [`open`](../attributes.html#open).
+/// Common attributes include: [`open`](../attribute.html#open).
 ///
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details
 ///
@@ -1569,8 +1569,8 @@ pub fn details(
 /// opened _imperatively_ by calling the `showModal()` method instead of relying
 /// on the `open` attribute.
 ///
-/// Common attributes include: [`closedby`](../attributes.html#closedby) and
-/// [`open`](../attributes.html#open).
+/// Common attributes include: [`closedby`](../attribute.html#closedby) and
+/// [`open`](../attribute.html#open).
 ///
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog
 ///
@@ -1605,7 +1605,7 @@ pub fn summary(
 /// The children rendered inside a `<slot>` element are used as fallback content
 /// when no content has been assigned to the slot by a parent element.
 /// 
-/// Common attributes include: [`name`](../attributes.html#name).
+/// Common attributes include: [`name`](../attribute.html#name).
 ///
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/slot
 ///
@@ -1620,10 +1620,10 @@ pub fn slot(
 /// instead can be cloned by JavaScript or used when server-rendering a custom
 /// element.
 ///
-/// Common attributes include: [`shadowrootmode`](../attributes.html#shadowrootmode),
-/// [`shadowrootclonable`](../attributes.html#shadowrootclonable),
-/// [`shadowrootdelegatesfocus`](../attributes.html#shadowrootdelegatesfocus), and
-/// [`shadowrootserializable`](../attributes.html#shadowrootserializable).
+/// Common attributes include: [`shadowrootmode`](../attribute.html#shadowrootmode),
+/// [`shadowrootclonable`](../attribute.html#shadowrootclonable),
+/// [`shadowrootdelegatesfocus`](../attribute.html#shadowrootdelegatesfocus), and
+/// [`shadowrootserializable`](../attribute.html#shadowrootserializable).
 ///
 /// See also: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/template
 ///

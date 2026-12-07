@@ -77,7 +77,7 @@
 ////
 //// The `Effect` type here encompasses things like HTTP requests and other kinds
 //// of communication with the "outside world". You can read more about effects
-//// and their purpose in the [`effect`](./effect.html) module.
+//// and their purpose in the [`effect`](./lustre/effect.html) module.
 ////
 //// For many kinds of apps, you can take these three building blocks and put
 //// together a Lustre application capable of running *anywhere*. Because of that,
@@ -114,7 +114,7 @@
 //// - [`Making HTTP requests`](https://github.com/lustre-labs/lustre/tree/main/examples/03-effects/01-http-requests)
 //// - [`Routing`](https://github.com/lustre-labs/lustre/tree/main/examples/04-applications/01-routing)
 //// - [`Creating components`](https://github.com/lustre-labs/lustre/tree/main/examples/05-components/01-basic-setup)
-//// - [`Creating server components`](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/01-basic-setup)
+//// - [`Creating server components`](https://github.com/lustre-labs/lustre/tree/main/examples/06-server-components/01-basic-setup-erlang)
 ////
 //// ## Companion libraries
 ////
@@ -273,7 +273,7 @@ pub fn simple(
 ///
 /// To learn more about effects and their purpose, take a look at the
 /// [`effect`](./lustre/effect.html) module or the
-/// [HTTP requests example](https://github.com/lustre-labs/lustre/tree/main/examples/05-http-requests).
+/// [HTTP requests example](https://github.com/lustre-labs/lustre/tree/main/examples/03-effects/01-http-requests).
 ///
 pub fn application(
   init init: fn(arguments) -> #(model, Effect(message)),
@@ -467,7 +467,7 @@ pub fn factory(
 /// > **Note**: This function is only meaningful when running in the browser and will
 /// > produce a `NotABrowser` error if called anywhere else. For server contexts,
 /// > you can render a Lustre server component using [`start_server_component`](#start_server_component)
-/// > or [`start_actor`](#start_actor) instead.
+/// > instead.
 ///
 @external(javascript, "./lustre/runtime/client/component.ffi.mjs", "make_component")
 pub fn register(

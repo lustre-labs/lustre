@@ -9,8 +9,8 @@ in other frameworks that use a virtual DOM. For example, here is what React has 
 [say about this](https://react.dev/learn/rendering-lists#keeping-list-items-in-order-with-key).
 
 We'll explore a visual issue example below, but the quick solution to this issue
-is to use the [`element.keyed`](https://hexdocs.pm/lustre/lustre/element.html#keyed)
-function so Lustre can more accurately track which items in a list have changed.
+is to use [keyed elements](https://hexdocs.pm/lustre/lustre/element/keyed.html)
+so Lustre can more accurately track which items in a list have changed.
 
 ## Seeing double
 
@@ -67,7 +67,7 @@ Lustre to better track which items have changed, moved, been removed, etc. Keyed
 elements were intentionally not used in the quickstart tutorial in an attempt to
 focus on the fundamentals.
 
-Here is one possible way to use `element.keyed` in the `view` function, where the
+Here is one possible way to use `keyed.div` in the `view` function, where the
 image slug is used as the key:
 
 ```gleam
