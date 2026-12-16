@@ -207,17 +207,23 @@ fn loop(
         }
       }
 
-    ClientDeregisteredSubject(client:) -> {
-      let subscribers = dict.delete(state.subscribers, client)
+    ClientDeregisteredSubject(client:) ->
+      case dict.get(state.subscribers, client) {
+        Error(_) -> actor.continue(state)
+        Ok(monitor) -> {
+          process.demonitor_process(monitor)
 
-      case state.config.on_disconnect {
-        option.None -> Nil
-        option.Some(message) ->
-          process.send(state.self, EffectDispatchedMessage(message:))
+          let subscribers = dict.delete(state.subscribers, client)
+
+          case state.config.on_disconnect {
+            option.None -> Nil
+            option.Some(message) ->
+              process.send(state.self, EffectDispatchedMessage(message:))
+          }
+
+          actor.continue(State(..state, subscribers:))
+        }
       }
-
-      actor.continue(State(..state, subscribers:))
-    }
 
     ClientRegisteredCallback(callback:) ->
       case set.contains(state.callbacks, callback) {
